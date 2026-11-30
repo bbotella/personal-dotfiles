@@ -45,9 +45,11 @@ alias wget="wget -c"  # Resume downloads by default
 # =============================================================================
 # File Operations
 # =============================================================================
-alias ll="ls -alF"
-alias la="ls -A"
-alias l="ls -CF"
+# These build on the eza-based `ls` alias (see .aliases.sh), so use eza flags
+alias ll="ls --all"
+alias la="ls --all"
+alias l="ls"
+alias lt="ls --sort=modified --reverse"  # newest first
 alias grep="grep --color=auto"
 alias fgrep="fgrep --color=auto"
 alias egrep="egrep --color=auto"

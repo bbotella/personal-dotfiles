@@ -1,7 +1,8 @@
 alias cat="bat"
 alias catp="bat -pp"  # plain: no line numbers, grid or pager, so it can be copied
 alias ggb="./gradlew clean && ./gradlew build"
-alias ls="eza --color=always --long --git --icons=always --no-user --no-permissions"
+# auto: colors and icons in the terminal, plain text when piped
+alias ls="eza --long --git --icons=auto --no-user --no-permissions"
 alias lst="eza --tree --level=2"
 alias vim="nvim"
 alias vi="nvim"
