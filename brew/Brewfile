@@ -28,6 +28,7 @@ brew "carapace"                # Multi-shell completion generator
 # Terminal & Multiplexers
 # =============================================================================
 brew "tmux"                    # Terminal multiplexer
+brew "tree-sitter-cli"          # Needed by nvim-treesitter to compile parsers
 brew "herdr"                    # Agent multiplexer for the terminal
 
 # =============================================================================
