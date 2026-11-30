@@ -70,7 +70,6 @@ personal-dotfiles/
 ├── install.sh            # Dotfiles installation
 ├── brew/Brewfile         # Homebrew packages
 ├── zsh/                  # Zsh configuration
-├── alfred/               # Alfred preferences & workflows
 ├── aliases/              # Shell aliases
 ├── exports/              # Environment variables
 └── [other configs...]    # Additional tool configurations

@@ -25,6 +25,8 @@ stow nvim zsh
 ### 🎯 **Core Tools**
 - **Neovim** - Modern Vim-based editor with LSP, debugging, and plugins
 - **Zsh + Oh My Zsh** - Enhanced shell with [Antidote](https://getantidote.github.io) plugin manager and [Powerlevel10k](https://github.com/romkatv/powerlevel10k) theme
+- **Ghostty + Herdr** - GPU-accelerated terminal and agent multiplexer
+- **SDKMAN** - JDK and SDK manager (installed from Homebrew, loaded lazily)
 
 ### ⚙️ **Configuration Highlights**
 - **Neovim**: Kickstart-based config with custom plugins and keybindings
@@ -36,11 +38,15 @@ stow nvim zsh
 
 ```
 ├── nvim/           # Neovim configuration
-├── zsh/            # Zsh and Oh My Zsh setup
+├── zsh/            # Zsh, Antidote plugins and Powerlevel10k
+├── aliases/        # Shell aliases and helper functions
+├── git/            # Git config, global ignore, commit template and hooks
 ├── brew/           # Homebrew bundle and formulas
 ├── ssh/            # SSH configuration
-├── scripts/        # Utility scripts
-└── templates/      # Configuration templates
+├── exports/        # Environment variables
+├── vim/            # Vim configuration
+├── intelliJ/       # IdeaVim configuration
+└── scripts/        # Utility scripts
 ```
 
 ## 🛠️ Installation
