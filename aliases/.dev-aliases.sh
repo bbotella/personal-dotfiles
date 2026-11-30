@@ -45,10 +45,11 @@ alias wget="wget -c"  # Resume downloads by default
 # =============================================================================
 # File Operations
 # =============================================================================
-# These build on the eza-based `ls` alias (see .aliases.sh), so use eza flags
+# ll, la and lt build on the eza-based `ls` alias (see .aliases.sh), so they use
+# eza flags; `l` is its own compact view
 alias ll="ls --all"
 alias la="ls --all"
-alias l="ls"
+alias l="eza --icons=auto --classify=auto --git"  # compact grid with type markers (/ and *)
 alias lt="ls --sort=modified --reverse"  # newest first
 alias grep="grep --color=auto"
 alias fgrep="fgrep --color=auto"
