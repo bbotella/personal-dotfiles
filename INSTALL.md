@@ -5,16 +5,28 @@
 Run this single command to set up everything:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/yourusername/personal-dotfiles/main/bootstrap.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bbotella/personal-dotfiles/main/bootstrap.sh | bash
 ```
 
 Or clone and run locally:
 
 ```bash
-git clone https://github.com/yourusername/personal-dotfiles.git ~/personal-dotfiles
+git clone https://github.com/bbotella/personal-dotfiles.git ~/personal-dotfiles
 cd ~/personal-dotfiles
 ./bootstrap.sh
 ./install.sh
+```
+
+Both scripts work on **macOS** and on **Debian/Ubuntu Linux**. On Linux, Homebrew
+is installed as Linuxbrew and `brew/Brewfile.linux` (a CLI-only subset) is used
+instead of `brew/Brewfile`.
+
+`install.sh` options:
+
+```bash
+./install.sh                 # install packages and link zsh, aliases, nvim, git (+ ghostty on macOS)
+./install.sh --no-packages   # only link, skip brew bundle
+./install.sh zsh nvim ssh    # link only the named stow packages (ssh is opt-in)
 ```
 
 ## 📋 Installation Scripts
@@ -29,8 +41,10 @@ cd ~/personal-dotfiles
 
 ### `install.sh` - Dotfiles Configuration
 - ✅ Backs up existing configurations
-- ✅ Installs Homebrew packages from Brewfile
-- ✅ Symlinks all dotfile configurations
+- ✅ Installs Homebrew packages from the Brewfile for your OS
+- ✅ Creates `~/.gitconfig.local` (git identity, not versioned)
+- ✅ Symlinks the dotfile packages with stow
+- ✅ Restores Neovim plugins from `lazy-lock.json`
 - ✅ Provides detailed logging
 - ✅ Handles errors gracefully
 
