@@ -48,7 +48,7 @@ cd ~/personal-dotfiles
 - **lazygit**, **lazydocker** (TUI applications)
 
 ### Applications
-- **Alfred**, **iTerm2**, **Wezterm**
+- **Alfred**, **Ghostty** (with **Herdr**)
 - **JetBrains Toolbox**, **Sublime Text**, **Zed**
 - **Docker**, **Postman** (development)
 - **VLC**, **Discord**, **Telegram** (media/communication)

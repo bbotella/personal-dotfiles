@@ -17,7 +17,7 @@ cd ~/dotfiles
 brew bundle install --file=brew/Brewfile
 
 # Deploy configurations
-stow nvim zsh wezterm tmux
+stow nvim zsh tmux
 ```
 
 ## 📦 What's Included
@@ -26,7 +26,6 @@ stow nvim zsh wezterm tmux
 - **Neovim** - Modern Vim-based editor with LSP, debugging, and plugins
 - **Zsh + Oh My Zsh** - Enhanced shell with [Antidote](https://getantidote.github.io) plugin manager and [Powerlevel10k](https://github.com/romkatv/powerlevel10k) theme
 - **Tmux** - Terminal multiplexer for session management
-- **WezTerm** - GPU-accelerated terminal emulator
 
 ### ⚙️ **Configuration Highlights**
 - **Neovim**: Kickstart-based config with custom plugins and keybindings
@@ -39,7 +38,6 @@ stow nvim zsh wezterm tmux
 ```
 ├── nvim/           # Neovim configuration
 ├── zsh/            # Zsh and Oh My Zsh setup
-├── wezterm/        # WezTerm terminal configuration
 ├── tmux/           # Tmux configuration
 ├── brew/           # Homebrew bundle and formulas
 ├── ssh/            # SSH configuration
@@ -85,7 +83,6 @@ stow nvim zsh wezterm tmux
    # Or deploy specific configurations
    stow nvim
    stow zsh
-   stow wezterm
    ```
 
 ## ⌨️ Key Features & Shortcuts
