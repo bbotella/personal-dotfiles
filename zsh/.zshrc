@@ -125,10 +125,26 @@ sdk() {
   source "$SDKMAN_DIR/bin/sdkman-init.sh"
   sdk "$@"
 }
-export PATH="/opt/homebrew/opt/node@22/bin:$PATH"
 
 # Load aliases at the very end to ensure they override any plugin aliases
 if [[ -f $HOME/.aliases.sh ]]; then
   source $HOME/.aliases.sh
 fi
 source <(acc --zsh-completions 2>/dev/null)
+
+alias docker=podman
+alias docker-compose=podman-compose
+# Point Docker-compatible tools (Testcontainers, IDEs, ...) at the Podman socket
+if (( $+commands[podman] )); then
+  _podman_sock=$(podman machine inspect --format '{{.ConnectionInfo.PodmanSocket.Path}}' 2>/dev/null)
+  [[ -n $_podman_sock ]] && export DOCKER_HOST="unix://$_podman_sock"
+  unset _podman_sock
+fi
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:$HOME/.lmstudio/bin"
+# End of LM Studio CLI section
+
+
+# opencode
+export PATH="$HOME/.opencode/bin:$PATH"
