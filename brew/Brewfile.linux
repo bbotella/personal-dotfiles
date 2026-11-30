@@ -31,3 +31,4 @@ brew "direnv"                  # Environment variable management
 brew "lazygit"                 # Git TUI
 brew "lazydocker"              # Docker TUI
 brew "sdkman/tap/sdkman-cli"   # SDK manager (JDKs, Maven, Gradle...)
+brew "zip"                     # Required by SDKMAN to unpack JDKs
