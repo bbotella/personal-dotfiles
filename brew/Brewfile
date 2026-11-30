@@ -58,6 +58,9 @@ brew "direnv"                  # Environment variable management
 brew "gonzo"                   # Terminal workspace and session manager
 brew "mods"                    # AI on the command line
 cask "cursor-cli"              # Cursor command-line agent
+cask "claude-code"             # Claude Code CLI
+brew "ollama"                  # Run LLMs locally
+brew "uv"                      # Fast Python package manager
 
 # =============================================================================
 # Container & Cloud Tools
@@ -65,6 +68,9 @@ cask "cursor-cli"              # Cursor command-line agent
 brew "docker"                 # Container platform
 brew "docker-buildx"          # Docker build extensions
 brew "docker-compose"         # Multi-container Docker applications
+brew "podman"                 # Daemonless container engine (docker is aliased to it)
+brew "podman-compose"         # Compose for Podman
+brew "awscli"                 # AWS command-line interface
 brew "kubernetes-cli"         # Kubernetes command-line tool
 brew "lazydocker"             # Docker TUI
 brew "lazygit"                # Git TUI
