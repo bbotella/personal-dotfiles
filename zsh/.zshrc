@@ -132,10 +132,11 @@ if [[ -f $HOME/.aliases.sh ]]; then
 fi
 source <(acc --zsh-completions 2>/dev/null)
 
-alias docker=podman
-alias docker-compose=podman-compose
-# Point Docker-compatible tools (Testcontainers, IDEs, ...) at the Podman socket
+# Use Podman as a Docker replacement, only on machines that have it
 if (( $+commands[podman] )); then
+  alias docker=podman
+  alias docker-compose=podman-compose
+  # Point Docker-compatible tools (Testcontainers, IDEs, ...) at the Podman socket
   _podman_sock=$(podman machine inspect --format '{{.ConnectionInfo.PodmanSocket.Path}}' 2>/dev/null)
   [[ -n $_podman_sock ]] && export DOCKER_HOST="unix://$_podman_sock"
   unset _podman_sock
