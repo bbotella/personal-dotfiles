@@ -10,14 +10,13 @@ A comprehensive collection of dotfiles featuring Neovim, Zsh with Oh My Zsh, and
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/personal-dotfiles.git ~/dotfiles
-cd ~/dotfiles
+git clone https://github.com/bbotella/personal-dotfiles.git ~/personal-dotfiles
+cd ~/personal-dotfiles
 
-# Install dependencies
-brew bundle install --file=brew/Brewfile
-
-# Deploy configurations
-stow nvim zsh
+# Install Homebrew, stow and zsh, then packages and symlinks
+# (works on macOS and Debian/Ubuntu; see INSTALL.md)
+./bootstrap.sh
+./install.sh
 ```
 
 ## 📦 What's Included
@@ -68,8 +67,8 @@ stow nvim zsh
 
 3. **Clone this repository**:
    ```bash
-   git clone <your-repo-url> ~/dotfiles
-   cd ~/dotfiles
+   git clone https://github.com/bbotella/personal-dotfiles.git ~/personal-dotfiles
+   cd ~/personal-dotfiles
    ```
 
 4. **Install applications and dependencies**:
