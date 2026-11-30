@@ -64,7 +64,6 @@ Makefiles:       tabs (requirement)
 ### **Project Navigation**
 ```bash
 dev         # cd ~/Documents/dev
-xerador     # cd to your Cassandra project
 dotfiles    # cd ~/personal-dotfiles
 mkcd <dir>  # Create directory and cd into it
 ```
@@ -188,8 +187,8 @@ stow -R .
 
 ### **Daily Development Workflow**
 ```bash
-# Navigate to project
-xerador
+# Navigate to the dev folder
+dev
 
 # Check project environment
 load_project_env

@@ -16,7 +16,6 @@ Your Git workflow is now significantly enhanced with powerful configurations, al
 ### **Work-Specific Config** (`.gitconfig-work`)
 - **Conditional loading**: Automatically applied in work directories
 - **Separate identity**: Different name/email for work projects
-- **Work-specific aliases**: Xerador project shortcuts
 - **SSH key support**: Different keys for work vs personal
 
 ### **Global Gitignore** (`.gitignore_global`)
@@ -52,14 +51,6 @@ git sw       # Modern switch command
 git cb       # Create and switch to new branch
 git cleanup  # Delete all merged branches
 git recent   # Show recent branches with dates
-```
-
-### **Work Project Shortcuts**
-```bash
-git work     # Quick status of Xerador project
-git wlog     # Log of Xerador project
-git wpush    # Push Xerador project
-git wpull    # Pull Xerador project
 ```
 
 ## 🛠️ **Utility Scripts**
@@ -202,19 +193,6 @@ git lg
 
 # Clean up after merging
 git-cleanup
-```
-
-### **Work Projects**
-```bash
-# Quick work project status
-git work
-
-# Work project history
-git wlog
-
-# Switch to work branch and deploy
-git sw develop
-git xbuild  # (from work config)
 ```
 
 ## 💡 **Pro Tips**

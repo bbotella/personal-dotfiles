@@ -18,13 +18,6 @@
 
 # Work-specific aliases for common tasks
 [alias]
-    # Xerador project shortcuts
-    xerador = "!cd ~/Documents/dev/data-services-control-plane"
-    xst = "!cd ~/Documents/dev/data-services-control-plane && git status"
-    xlg = "!cd ~/Documents/dev/data-services-control-plane && git lg"
-    xbuild = "!cd ~/Documents/dev/data-services-control-plane && ./gradlew build"
-    xtest = "!cd ~/Documents/dev/data-services-control-plane && ./gradlew test"
-    
     # Common work patterns
     feature = "!f() { git checkout -b feature/$1; }; f"
     hotfix = "!f() { git checkout -b hotfix/$1; }; f"

@@ -122,12 +122,6 @@
     # === Cleanup ===
     cleanup = "!git branch --merged | grep -v '\\*\\|main\\|master\\|develop' | xargs -n 1 git branch -d"
     prune-all = "!git remote | xargs -n 1 git remote prune"
-    
-    # === Work-specific (for your Xerador project) ===
-    work = "!cd ~/Documents/dev/data-services-control-plane && git status"
-    wlog = "!cd ~/Documents/dev/data-services-control-plane && git lg"
-    wpush = "!cd ~/Documents/dev/data-services-control-plane && git push"
-    wpull = "!cd ~/Documents/dev/data-services-control-plane && git pull"
 
 # =============================================================================
 # Conditional Configuration (Personal vs Work)

@@ -112,10 +112,6 @@ zstyle ':fzf-tab:*' prefix ''  # Remove prefix dot/indicator
 zstyle ':fzf-tab:complete:cd:*' fzf-preview 'eza --tree --color=always $realpath | head -200'
 zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'eza --tree --color=always $realpath | head -200'
 
-## defines helpful shell functions; `xjdk` for info; `xjdk 17` to set JDK17; `xjdk register` to find new JDKs
-XERADOR_PROJECT_PATH="/Users/bernardobotellacorbi/Documents/dev/data-services-control-plane";
-[[ -r ${XERADOR_PROJECT_PATH}/bin/shellFunctions.rc ]] && source ${XERADOR_PROJECT_PATH}/bin/shellFunctions.rc
-
 #THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"

@@ -5,7 +5,6 @@
 # Project Navigation
 # =============================================================================
 alias dev="cd ~/Documents/dev"
-alias xerador="cd ~/Documents/dev/data-services-control-plane"
 alias dotfiles="cd ~/personal-dotfiles"
 
 # Quick directory shortcuts
