@@ -14,11 +14,9 @@ config.font = wezterm.font("JetBrainsMono Nerd Font")
 config.font_size = 14.0
 
 -- Bypass mouse reporting to applications when these modifiers are pressed
--- This allows Cmd+Click to work in WezTerm even when Zellij has mouse mode enabled
+-- This allows Cmd+Click to work in WezTerm
 config.bypass_mouse_reporting_modifiers = "CMD"
 
--- Default program - auto-attach to last Zellij session or create new one
-config.default_prog = { "/opt/homebrew/bin/zellij", "attach", "--create", "Apple" }
 
 -- Don't ask for confirmation when closing
 config.window_close_confirmation = "NeverPrompt"
@@ -36,7 +34,7 @@ config.hyperlink_rules = wezterm.default_hyperlink_rules()
 
 -- Mouse bindings for clickable links
 config.mouse_bindings = {
-  -- Open links with Cmd+Click (works with Zellij)
+  -- Open links with Cmd+Click
   {
     event = { Up = { streak = 1, button = "Left" } },
     mods = "CMD",

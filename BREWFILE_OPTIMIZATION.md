@@ -106,11 +106,10 @@ The 8 selected fonts cover all major use cases:
 
 ## 🔄 **Migration Path**
 
-1. **Backup created**: `brew/Brewfile.backup`
-2. **Test installation**: `brew bundle check --file=brew/Brewfile`
-3. **Optional cleanup**: Run `./scripts/optimize-fonts.sh`
-4. **Install missing**: `brew bundle install --file=brew/Brewfile`
-5. **Verify**: Check that your tools still work as expected
+1. **Test installation**: `brew bundle check --file=brew/Brewfile`
+2. **Optional cleanup**: Run `./scripts/optimize-fonts.sh`
+3. **Install missing**: `brew bundle install --file=brew/Brewfile`
+4. **Verify**: Check that your tools still work as expected
 
 ## 🛠️ **Customization**
 

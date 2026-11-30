@@ -70,7 +70,7 @@ backup_existing_configs() {
     local configs=(
         ".zshrc" ".zshenv" ".aliases.sh" ".exports.sh"
         ".tmux.conf" ".vimrc" ".gitconfig"
-        ".config/zellij" ".config/nvim"
+        ".config/nvim"
     )
     
     local backed_up=0

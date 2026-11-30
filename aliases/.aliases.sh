@@ -28,18 +28,6 @@ alias install-git-hooks="~/personal-dotfiles/scripts/install-git-hooks"
 # SSH utilities
 alias ssh-helper="~/personal-dotfiles/scripts/ssh-helper"
 
-# Zellij aliases
-alias zj="zellij"
-alias zjs="~/personal-dotfiles/scripts/zellij-session"
-alias zj-sys="zellij --layout sysadmin"
-alias zj-docker="zellij --layout docker"
-alias zj-work="zellij --layout work"
-alias zj-dev="zellij --layout dev"
-
-# Zellij session management
-alias zj-list="zellij list-sessions"
-alias zj-kill="zellij kill-session"
-alias zj-attach="zellij attach"
 
 # Load development-specific aliases and functions
 if [[ -f ~/.dev-aliases.sh ]]; then

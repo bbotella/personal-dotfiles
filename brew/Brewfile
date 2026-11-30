@@ -28,7 +28,6 @@ brew "carapace"                # Multi-shell completion generator
 # Terminal & Multiplexers
 # =============================================================================
 brew "tmux"                    # Terminal multiplexer
-brew "zellij"                  # Modern terminal workspace
 
 # =============================================================================
 # Navigation & File Management

@@ -2,7 +2,7 @@
 
 > Modern, organized, and efficient development environment configuration
 
-A comprehensive collection of dotfiles featuring Neovim, Zsh with Oh My Zsh, terminal multiplexers (Zellij/Tmux), and development tools. Managed with GNU Stow for easy deployment and maintenance.
+A comprehensive collection of dotfiles featuring Neovim, Zsh with Oh My Zsh, Tmux, and development tools. Managed with GNU Stow for easy deployment and maintenance.
 
 *Based on [cchacin's dotfiles](https://github.com/cchacin/dotfiles) - thanks for the inspiration!*
 
@@ -17,7 +17,7 @@ cd ~/dotfiles
 brew bundle install --file=brew/Brewfile
 
 # Deploy configurations
-stow nvim zsh wezterm zellij tmux
+stow nvim zsh wezterm tmux
 ```
 
 ## 📦 What's Included
@@ -25,7 +25,7 @@ stow nvim zsh wezterm zellij tmux
 ### 🎯 **Core Tools**
 - **Neovim** - Modern Vim-based editor with LSP, debugging, and plugins
 - **Zsh + Oh My Zsh** - Enhanced shell with [Antidote](https://getantidote.github.io) plugin manager and [Powerlevel10k](https://github.com/romkatv/powerlevel10k) theme
-- **Zellij/Tmux** - Terminal multiplexers for session management
+- **Tmux** - Terminal multiplexer for session management
 - **WezTerm** - GPU-accelerated terminal emulator
 
 ### ⚙️ **Configuration Highlights**
@@ -40,7 +40,6 @@ stow nvim zsh wezterm zellij tmux
 ├── nvim/           # Neovim configuration
 ├── zsh/            # Zsh and Oh My Zsh setup
 ├── wezterm/        # WezTerm terminal configuration
-├── zellij/         # Zellij terminal multiplexer
 ├── tmux/           # Tmux configuration
 ├── brew/           # Homebrew bundle and formulas
 ├── ssh/            # SSH configuration
@@ -87,7 +86,6 @@ stow nvim zsh wezterm zellij tmux
    stow nvim
    stow zsh
    stow wezterm
-   stow zellij
    ```
 
 ## ⌨️ Key Features & Shortcuts
@@ -104,7 +102,6 @@ stow nvim zsh wezterm zellij tmux
 | `K` | Show hover documentation |
 
 ### Terminal & Multiplexer
-- **Zellij**: Modern terminal multiplexer with Alt+Y for Harpoon integration
 - **Tmux**: Traditional terminal multiplexer for session management
 - **Enhanced aliases**: Improved `ls`, `grep`, and navigation commands
 

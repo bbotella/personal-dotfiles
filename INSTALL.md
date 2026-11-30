@@ -42,7 +42,7 @@ cd ~/personal-dotfiles
 - **Homebrew** - Package manager for macOS
 
 ### Development Tools
-- **Git**, **Neovim**, **Zellij** (terminal multiplexer)
+- **Git**, **Neovim**
 - **Ripgrep**, **fd**, **bat**, **eza** (modern CLI tools)
 - **fzf** (fuzzy finder), **zoxide** (smart cd)
 - **lazygit**, **lazydocker** (TUI applications)
@@ -70,7 +70,6 @@ personal-dotfiles/
 ├── install.sh            # Dotfiles installation
 ├── brew/Brewfile         # Homebrew packages
 ├── zsh/                  # Zsh configuration
-├── zellij/               # Terminal multiplexer config
 ├── alfred/               # Alfred preferences & workflows
 ├── aliases/              # Shell aliases
 ├── exports/              # Environment variables
