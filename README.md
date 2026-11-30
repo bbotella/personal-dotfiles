@@ -2,7 +2,7 @@
 
 > Modern, organized, and efficient development environment configuration
 
-A comprehensive collection of dotfiles featuring Neovim, Zsh with Oh My Zsh, Tmux, and development tools. Managed with GNU Stow for easy deployment and maintenance.
+A comprehensive collection of dotfiles featuring Neovim, Zsh with Oh My Zsh, and development tools. Managed with GNU Stow for easy deployment and maintenance.
 
 *Based on [cchacin's dotfiles](https://github.com/cchacin/dotfiles) - thanks for the inspiration!*
 
@@ -17,7 +17,7 @@ cd ~/dotfiles
 brew bundle install --file=brew/Brewfile
 
 # Deploy configurations
-stow nvim zsh tmux
+stow nvim zsh
 ```
 
 ## 📦 What's Included
@@ -25,7 +25,6 @@ stow nvim zsh tmux
 ### 🎯 **Core Tools**
 - **Neovim** - Modern Vim-based editor with LSP, debugging, and plugins
 - **Zsh + Oh My Zsh** - Enhanced shell with [Antidote](https://getantidote.github.io) plugin manager and [Powerlevel10k](https://github.com/romkatv/powerlevel10k) theme
-- **Tmux** - Terminal multiplexer for session management
 
 ### ⚙️ **Configuration Highlights**
 - **Neovim**: Kickstart-based config with custom plugins and keybindings
@@ -38,7 +37,6 @@ stow nvim zsh tmux
 ```
 ├── nvim/           # Neovim configuration
 ├── zsh/            # Zsh and Oh My Zsh setup
-├── tmux/           # Tmux configuration
 ├── brew/           # Homebrew bundle and formulas
 ├── ssh/            # SSH configuration
 ├── scripts/        # Utility scripts
@@ -98,8 +96,7 @@ stow nvim zsh tmux
 | `gd` | Go to definition |
 | `K` | Show hover documentation |
 
-### Terminal & Multiplexer
-- **Tmux**: Traditional terminal multiplexer for session management
+### Terminal
 - **Enhanced aliases**: Improved `ls`, `grep`, and navigation commands
 
 ## 🔧 Management Commands

@@ -69,7 +69,7 @@ backup_existing_configs() {
     # List of common config files/dirs to backup
     local configs=(
         ".zshrc" ".zshenv" ".aliases.sh" ".exports.sh"
-        ".tmux.conf" ".vimrc" ".gitconfig"
+        ".vimrc" ".gitconfig"
         ".config/nvim"
     )
     
