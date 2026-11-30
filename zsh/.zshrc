@@ -143,10 +143,6 @@ if (( $+commands[podman] )); then
   unset _podman_sock
 fi
 
-# Added by LM Studio CLI (lms)
-export PATH="$PATH:$HOME/.lmstudio/bin"
-# End of LM Studio CLI section
-
-
-# opencode
-export PATH="$HOME/.opencode/bin:$PATH"
+# Machine-specific settings and lines appended by installers (LM Studio,
+# opencode, ...) live in ~/.zshrc.local, which is not versioned.
+[[ -f $HOME/.zshrc.local ]] && source $HOME/.zshrc.local
