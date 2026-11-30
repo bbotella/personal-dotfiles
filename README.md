@@ -41,7 +41,7 @@ stow nvim zsh
 ├── zsh/            # Zsh, Antidote plugins and Powerlevel10k
 ├── aliases/        # Shell aliases and helper functions
 ├── git/            # Git config, global ignore, commit template and hooks
-├── brew/           # Homebrew bundle and formulas
+├── brew/           # Brewfile (macOS) and Brewfile.linux (Linuxbrew, CLI only)
 ├── ssh/            # SSH configuration
 └── scripts/        # Utility scripts
 ```

@@ -41,6 +41,7 @@ typeset -gU cdpath fpath path
 # Zsh search path for executable
 path=(
   /opt/{homebrew,local}/{,s}bin(N)
+  /home/linuxbrew/.linuxbrew/{,s}bin(N)
   $HOME/{,s}bin(N)
   $HOME/scripts
   /usr/local/{,s}bin(N)
@@ -48,4 +49,5 @@ path=(
 )
 
 # Added by Toolbox App
-export PATH="$PATH:$HOME/Library/Application Support/JetBrains/Toolbox/scripts"
+[[ -d "$HOME/Library/Application Support/JetBrains/Toolbox/scripts" ]] && \
+  export PATH="$PATH:$HOME/Library/Application Support/JetBrains/Toolbox/scripts"

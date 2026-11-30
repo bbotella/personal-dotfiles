@@ -18,7 +18,11 @@ alias ~="cd ~"
 # =============================================================================
 alias ports="lsof -i -P -n | grep LISTEN"
 alias myip="curl -s ifconfig.me && echo"
-alias localip="ipconfig getifaddr en0"
+if [[ $OSTYPE == darwin* ]]; then
+    alias localip="ipconfig getifaddr en0"
+else
+    alias localip="hostname -I | awk '{print \$1}'"
+fi
 alias weather="curl -s wttr.in"
 alias speedtest="curl -s https://raw.githubusercontent.com/sivel/speedtest-cli/master/speedtest.py | python -"
 
@@ -30,7 +34,11 @@ alias topmem="ps aux --sort=-%mem | head"
 # =============================================================================
 # Network & Security
 # =============================================================================
-alias flushdns="sudo dscacheutil -flushcache && sudo killall -HUP mDNSResponder"
+if [[ $OSTYPE == darwin* ]]; then
+    alias flushdns="sudo dscacheutil -flushcache && sudo killall -HUP mDNSResponder"
+else
+    alias flushdns="sudo resolvectl flush-caches"
+fi
 alias openports="sudo lsof -i | grep LISTEN"
 alias wget="wget -c"  # Resume downloads by default
 

@@ -1,0 +1,33 @@
+# =============================================================================
+# Homebrew Bundle for Linux (Linuxbrew)
+# =============================================================================
+# A curated, CLI-only subset of Brewfile: no casks or macOS-only tools.
+# Install: brew bundle install --file=brew/Brewfile.linux
+
+tap "sdkman/tap"
+
+# Shell
+brew "zsh"                     # Shell (not the default on Ubuntu)
+brew "stow"                    # Symlink farm manager for dotfiles
+brew "antidote"                # Fast zsh plugin manager
+brew "carapace"                # Multi-shell completion generator
+brew "herdr"                   # Agent multiplexer for the terminal
+
+# Navigation & files
+brew "fzf"                     # Fuzzy finder
+brew "zoxide"                  # Smart cd replacement
+brew "fd"                      # Fast find alternative
+brew "ripgrep"                 # Fast grep alternative
+brew "bat"                     # Cat with syntax highlighting
+brew "eza"                     # Modern ls replacement
+brew "btop"                    # System monitor
+brew "jq"                      # JSON processor
+
+# Development
+brew "neovim"                  # Modern vim
+brew "tree-sitter-cli"         # Needed by nvim-treesitter to compile parsers
+brew "git-delta"               # Better git diffs
+brew "direnv"                  # Environment variable management
+brew "lazygit"                 # Git TUI
+brew "lazydocker"              # Docker TUI
+brew "sdkman/tap/sdkman-cli"   # SDK manager (JDKs, Maven, Gradle...)
