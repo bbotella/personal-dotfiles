@@ -42,6 +42,7 @@ cd ~/personal-dotfiles
 ├── git/            # Git config, global ignore, commit template and hooks
 ├── brew/           # Brewfile (macOS) and Brewfile.linux (Linuxbrew, CLI only)
 ├── ghostty/        # Ghostty terminal configuration
+├── herdr/          # Herdr configuration (Linux)
 ├── ssh/            # SSH configuration
 └── scripts/        # Utility scripts
 ```
@@ -101,6 +102,35 @@ cd ~/personal-dotfiles
 
 ### Terminal
 - **Enhanced aliases**: Improved `ls`, `grep`, and navigation commands
+
+## 🧰 Scripts, Aliases & Git
+
+### Scripts (`scripts/`)
+| Alias | Script | What it does |
+|-------|--------|--------------|
+| `git-cleanup` | `scripts/git-cleanup` | Remove merged branches and prune remote-tracking branches |
+| `git-stats` | `scripts/git-stats` | Repository statistics and summary |
+| `ssh-helper` | `scripts/ssh-helper` | Manage SSH keys (`ssh-list`, `ssh-test`, `ssh-info`) |
+| - | `scripts/optimize-fonts.sh` | Compare installed Nerd Font casks with the curated list in the Brewfile and clean up the extras |
+
+### Shell aliases (`aliases/`)
+- **Git**: `g`, `gs`, `gd`, `ga`, `gc`, `gp`, `gl`, `gco`, `gb`, `gf`, `gr`, `gm`, `glog`
+- **Tools**: `cat` -> `bat`, `ls` -> `eza`, `vim`/`vi` -> `nvim`, `lst` (tree view)
+- **Dev helpers** (`.dev-aliases.sh`): `mkcd`, `extract`, `serve`, `killport`, `backup`, `ports`, `localip`, Docker/Kubernetes/Gradle/npm shortcuts
+- Machine-specific additions go in `~/.zshrc.local` (not versioned)
+
+### Git (`git/`)
+- `.gitconfig` sets sensible defaults (rebase on pull, `delta` pager, `autoSetupRemote`) and many aliases: `git st`, `git lg`, `git cm`, `git ca`, `git pu`, `git pf`, `git recent`, `git cleanup`, `git aliases`
+- **Identity** is not versioned: put `user.name` and `user.email` in `~/.gitconfig.local` (`install.sh` creates it)
+- `.gitconfig-work` is loaded for repositories under `~/Documents/dev/` and `~/work/`; add work-specific settings there
+- `.gitmessage` is the commit template and `.gitignore_global` the global ignore list
+
+### SSH (`ssh/`, optional)
+`./install.sh ssh` links `~/.ssh/config`, which only sets GitHub and a few safe defaults and includes `~/.ssh/config.local`. Keep host aliases and usernames in that local file (see `ssh/.ssh/config.local.example`).
+
+### Terminal
+- **Ghostty** (`ghostty/`) installs its terminfo on SSH hosts automatically (`ssh-terminfo`), so remote shells render correctly
+- **Herdr** (`herdr/`, Linux only) starts the Linuxbrew zsh in new panes
 
 ## 🔧 Management Commands
 
