@@ -26,8 +26,6 @@ if [[ -z "$PAGER" ]]; then
   export PAGER='less'
 fi
 
-export TERM="xterm-256color"
-
 export LC_COLLATE=en_US.UTF-8
 export LC_CTYPE=en_US.UTF-8
 export LC_MESSAGES=en_US.UTF-8
@@ -48,3 +46,6 @@ path=(
   /usr/local/{,s}bin(N)
   $path
 )
+
+# Added by Toolbox App
+export PATH="$PATH:$HOME/Library/Application Support/JetBrains/Toolbox/scripts"
