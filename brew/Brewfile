@@ -57,6 +57,7 @@ brew "tlrc"                    # TL;DR pages client
 brew "direnv"                  # Environment variable management
 brew "gonzo"                   # Terminal workspace and session manager
 brew "mods"                    # AI on the command line
+cask "cursor-cli"              # Cursor command-line agent
 
 # =============================================================================
 # Container & Cloud Tools
