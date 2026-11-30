@@ -7,7 +7,7 @@
 #   ./install.sh --no-packages    # only link, do not run brew bundle
 #   ./install.sh zsh nvim ssh     # link only the given stow packages
 #
-# Default stow packages: zsh aliases nvim git (plus ghostty on macOS).
+# Default stow packages: zsh aliases nvim git (plus ghostty on macOS, herdr on Linux).
 # Optional packages such as `ssh` are linked only when named explicitly.
 
 set -e
@@ -73,7 +73,7 @@ detect_os() {
         DEFAULT_PACKAGES=(zsh aliases nvim git ghostty)
     else
         BREWFILE="brew/Brewfile.linux"
-        DEFAULT_PACKAGES=(zsh aliases nvim git)
+        DEFAULT_PACKAGES=(zsh aliases nvim git herdr)
     fi
     info "Detected $OS (Brewfile: $BREWFILE)"
 }
