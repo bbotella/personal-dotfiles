@@ -83,7 +83,6 @@ brew "poppler"                # PDF utilities
 # =============================================================================
 brew "python@3.11"           # Python 3.11
 brew "pipx"                   # Python package installer
-brew "virtualenvwrapper"     # Python virtual environment wrapper
 brew "ant"                    # Java build tool
 brew "sdkman/tap/sdkman-cli"  # SDK manager (JDKs, Maven, Gradle...)
 brew "lua"                    # Lua programming language
