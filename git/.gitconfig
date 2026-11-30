@@ -52,7 +52,7 @@
     light = false
     side-by-side = true
     line-numbers = true
-    syntax-theme = Catppuccin-mocha
+    syntax-theme = Catppuccin Mocha
 
 [interactive]
     diffFilter = delta --color-only --features=interactive
