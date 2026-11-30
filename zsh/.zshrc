@@ -16,12 +16,12 @@ else
 fi
 
 # Homebrew prefix (macOS arm64/Intel or Linuxbrew), found without spawning brew
-for _brew_prefix in /opt/homebrew /usr/local /home/linuxbrew/.linuxbrew; do
-  [[ -x $_brew_prefix/bin/brew ]] && break
+for _dotfiles_brew_prefix in /opt/homebrew /usr/local /home/linuxbrew/.linuxbrew; do
+  [[ -x $_dotfiles_brew_prefix/bin/brew ]] && break
 done
 
 # source antidote
-source $_brew_prefix/opt/antidote/share/antidote/antidote.zsh
+source $_dotfiles_brew_prefix/opt/antidote/share/antidote/antidote.zsh
 antidote load
 
 export GPG_TTY=$(tty)
@@ -115,11 +115,11 @@ zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'eza --tree --color=always $
 
 # SDKMAN (Homebrew install), loaded lazily: the default candidates and JAVA_HOME
 # are set right away; the full init only runs the first time `sdk` is called.
-export SDKMAN_DIR="$_brew_prefix/opt/sdkman-cli/libexec"
+export SDKMAN_DIR="$_dotfiles_brew_prefix/opt/sdkman-cli/libexec"
 for _sdk_bin in "$SDKMAN_DIR"/candidates/*/current/bin(N); do
   path=("$_sdk_bin" $path)
 done
-unset _sdk_bin _brew_prefix
+unset _sdk_bin _dotfiles_brew_prefix
 [[ -d $SDKMAN_DIR/candidates/java/current ]] && export JAVA_HOME="$SDKMAN_DIR/candidates/java/current"
 sdk() {
   unfunction sdk
