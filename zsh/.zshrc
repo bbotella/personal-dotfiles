@@ -23,10 +23,6 @@ export GPG_TTY=$(tty)
 
 # Load configuration files (aliases will be loaded at the end to override plugins)
 
-if [[ -f $HOME/.exports.sh ]]; then
-  source $HOME/.exports.sh
-fi
-
 if [[ -f $HOME/.work.sh ]]; then
   source $HOME/.work.sh
 fi

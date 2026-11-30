@@ -43,9 +43,6 @@ stow nvim zsh
 ├── git/            # Git config, global ignore, commit template and hooks
 ├── brew/           # Homebrew bundle and formulas
 ├── ssh/            # SSH configuration
-├── exports/        # Environment variables
-├── vim/            # Vim configuration
-├── intelliJ/       # IdeaVim configuration
 └── scripts/        # Utility scripts
 ```
 

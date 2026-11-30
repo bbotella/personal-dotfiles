@@ -71,7 +71,6 @@ personal-dotfiles/
 ├── brew/Brewfile         # Homebrew packages
 ├── zsh/                  # Zsh configuration
 ├── aliases/              # Shell aliases
-├── exports/              # Environment variables
 └── [other configs...]    # Additional tool configurations
 ```
 
