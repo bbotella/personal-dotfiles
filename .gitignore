@@ -6,3 +6,4 @@
 /ssh/.ssh/known_hosts.old
 /ssh/.ssh/logs/rkcli.log
 *.zwc
+*.zwc.old
