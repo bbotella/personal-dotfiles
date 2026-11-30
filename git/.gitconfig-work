@@ -1,12 +1,6 @@
-[user]
-    # Work-specific email and name
-    # TODO: Replace with your work email and preferred work name
-    email = your.work.email@company.com
-    name = Your Work Name
-
-[core]
-    # Work-specific SSH key (if different)
-    sshCommand = ssh -i ~/.ssh/id_rsa_work
+# Work identity and SSH key are intentionally not set here: add them to
+# ~/.gitconfig.local (or a work-specific local file) so no placeholder
+# overrides your real identity.
 
 [commit]
     # Enable GPG signing for work commits (optional)

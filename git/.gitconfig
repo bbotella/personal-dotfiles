@@ -1,7 +1,6 @@
-[user]
-    # TODO: Replace with your actual name and email
-    name = Your Name
-    email = your.email@example.com
+# Identity (user.name, user.email) lives in ~/.gitconfig.local, which is not versioned.
+[include]
+    path = ~/.gitconfig.local
 
 [init]
     defaultBranch = main
