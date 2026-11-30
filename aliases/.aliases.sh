@@ -23,7 +23,6 @@ alias glog="git log --oneline --graph --decorate"
 # Git utility scripts
 alias git-cleanup="~/personal-dotfiles/scripts/git-cleanup"
 alias git-stats="~/personal-dotfiles/scripts/git-stats"
-alias install-git-hooks="~/personal-dotfiles/scripts/install-git-hooks"
 
 # SSH utilities
 alias ssh-helper="~/personal-dotfiles/scripts/ssh-helper"
