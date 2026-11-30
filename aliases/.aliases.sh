@@ -1,4 +1,5 @@
 alias cat="bat"
+alias catp="bat -pp"  # plain: no line numbers, grid or pager, so it can be copied
 alias ggb="./gradlew clean && ./gradlew build"
 alias ls="eza --color=always --long --git --icons=always --no-user --no-permissions"
 alias lst="eza --tree --level=2"

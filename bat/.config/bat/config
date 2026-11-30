@@ -1,0 +1,5 @@
+# bat configuration (https://github.com/sharkdp/bat#configuration-file)
+# The default style (line numbers, grid, header) is kept on purpose.
+# Use the `catp` alias for plain, copy-friendly output.
+
+--theme="Catppuccin Mocha"

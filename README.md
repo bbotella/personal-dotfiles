@@ -41,6 +41,7 @@ cd ~/personal-dotfiles
 ├── aliases/        # Shell aliases and helper functions
 ├── git/            # Git config, global ignore, commit template and hooks
 ├── brew/           # Brewfile (macOS) and Brewfile.linux (Linuxbrew, CLI only)
+├── bat/            # bat configuration (theme)
 ├── ghostty/        # Ghostty terminal configuration
 ├── herdr/          # Herdr configuration (Linux)
 ├── ssh/            # SSH configuration
@@ -115,7 +116,7 @@ cd ~/personal-dotfiles
 
 ### Shell aliases (`aliases/`)
 - **Git**: `g`, `gs`, `gd`, `ga`, `gc`, `gp`, `gl`, `gco`, `gb`, `gf`, `gr`, `gm`, `glog`
-- **Tools**: `cat` -> `bat`, `ls` -> `eza`, `vim`/`vi` -> `nvim`, `lst` (tree view)
+- **Tools**: `cat` -> `bat` (`catp` for plain output without line numbers, handy for copying), `ls` -> `eza`, `vim`/`vi` -> `nvim`, `lst` (tree view)
 - **Dev helpers** (`.dev-aliases.sh`): `mkcd`, `extract`, `serve`, `killport`, `backup`, `ports`, `localip`, Docker/Kubernetes/Gradle/npm shortcuts
 - Machine-specific additions go in `~/.zshrc.local` (not versioned)
 
