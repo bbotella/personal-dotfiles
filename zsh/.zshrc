@@ -112,9 +112,19 @@ zstyle ':fzf-tab:*' prefix ''  # Remove prefix dot/indicator
 zstyle ':fzf-tab:complete:cd:*' fzf-preview 'eza --tree --color=always $realpath | head -200'
 zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'eza --tree --color=always $realpath | head -200'
 
-#THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
-export SDKMAN_DIR="$HOME/.sdkman"
-[[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
+# SDKMAN (Homebrew install), loaded lazily: the default candidates and JAVA_HOME
+# are set right away; the full init only runs the first time `sdk` is called.
+export SDKMAN_DIR="/opt/homebrew/opt/sdkman-cli/libexec"
+for _sdk_bin in "$SDKMAN_DIR"/candidates/*/current/bin(N); do
+  path=("$_sdk_bin" $path)
+done
+unset _sdk_bin
+[[ -d $SDKMAN_DIR/candidates/java/current ]] && export JAVA_HOME="$SDKMAN_DIR/candidates/java/current"
+sdk() {
+  unfunction sdk
+  source "$SDKMAN_DIR/bin/sdkman-init.sh"
+  sdk "$@"
+}
 export PATH="/opt/homebrew/opt/node@22/bin:$PATH"
 
 # Load aliases at the very end to ensure they override any plugin aliases
