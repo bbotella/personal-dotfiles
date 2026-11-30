@@ -1,0 +1,7 @@
+# Ghostty configuration (https://ghostty.org/docs/config)
+
+# When connecting over SSH, install Ghostty's terminfo on the remote host if it
+# is missing (ssh-terminfo) and fall back to TERM=xterm-256color when that is
+# not possible. ssh-env also forwards COLORTERM and TERM_PROGRAM. Features not
+# listed here keep their defaults.
+shell-integration-features = ssh-terminfo,ssh-env

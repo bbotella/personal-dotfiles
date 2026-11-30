@@ -42,6 +42,7 @@ stow nvim zsh
 ├── aliases/        # Shell aliases and helper functions
 ├── git/            # Git config, global ignore, commit template and hooks
 ├── brew/           # Brewfile (macOS) and Brewfile.linux (Linuxbrew, CLI only)
+├── ghostty/        # Ghostty terminal configuration
 ├── ssh/            # SSH configuration
 └── scripts/        # Utility scripts
 ```
