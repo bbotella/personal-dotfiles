@@ -56,6 +56,11 @@ eval "$(zoxide init zsh --cmd cd)"
 
 eval "$(fzf --zsh)"
 
+# Alt+J also opens the directory picker (same as Alt+C, which macOS Option can
+# swallow: Option+C types a special character). On macOS, Ghostty sends ESC j for
+# Option+J (see ghostty/).
+bindkey '^[j' fzf-cd-widget
+
 # -- Use fd instead of fzf --
 
 export FZF_DEFAULT_COMMAND="fd --hidden --strip-cwd-prefix --exclude .git"

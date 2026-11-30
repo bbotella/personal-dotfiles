@@ -5,3 +5,8 @@
 # not possible. ssh-env also forwards COLORTERM and TERM_PROGRAM. Features not
 # listed here keep their defaults.
 shell-integration-features = ssh-terminfo,ssh-env
+
+# Option+J sends ESC j, which zsh reads as Alt+J (fzf directory picker). Only
+# this combination changes: every other Option shortcut still types its
+# special character, so macos-option-as-alt is deliberately left unset.
+keybind = alt+j=esc:j
