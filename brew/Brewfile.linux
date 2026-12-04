@@ -12,6 +12,7 @@ brew "stow"                    # Symlink farm manager for dotfiles
 brew "antidote"                # Fast zsh plugin manager
 brew "carapace"                # Multi-shell completion generator
 brew "herdr"                   # Agent multiplexer for the terminal
+brew "worktrunk"               # Git worktree management for parallel agents (wt)
 
 # Navigation & files
 brew "fzf"                     # Fuzzy finder

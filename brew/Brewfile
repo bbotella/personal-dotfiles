@@ -29,6 +29,7 @@ brew "carapace"                # Multi-shell completion generator
 # Terminal Multiplexer
 # =============================================================================
 brew "herdr"                    # Agent multiplexer for the terminal
+brew "worktrunk"                # Git worktree management for parallel agents (wt)
 
 # =============================================================================
 # Navigation & File Management
