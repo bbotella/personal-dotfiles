@@ -145,3 +145,4 @@ secrets.yaml
 # Docker
 .dockerignore
 Dockerfile.bak
+**/.claude/settings.local.json
