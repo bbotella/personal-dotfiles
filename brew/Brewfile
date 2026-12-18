@@ -15,6 +15,7 @@ tap "jesseduffield/lazydocker"
 tap "control-theory/gonzo"
 tap "charmbracelet/tap"
 tap "sdkman/tap"
+tap "deepanshumishraa/tap"
 
 # =============================================================================
 # System & Shell Essentials
@@ -43,6 +44,7 @@ brew "bat"                     # Cat with syntax highlighting
 brew "eza"                     # Modern ls replacement
 brew "yazi"                    # Terminal file manager
 brew "jless"                   # JSON viewer
+brew "deepanshumishraa/tap/leaf"  # Read PDFs, Markdown and web articles in the terminal
 
 # =============================================================================
 # Development Tools
