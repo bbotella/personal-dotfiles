@@ -10,7 +10,6 @@
 # =============================================================================
 tap "github/gh"
 tap "homebrew/bundle"
-tap "homebrew/cask-fonts"
 tap "jesseduffield/lazydocker"
 tap "control-theory/gonzo"
 tap "charmbracelet/tap"
@@ -113,7 +112,7 @@ cask "font-meslo-lg-nerd-font"          # Meslo LG (good for terminals)
 cask "font-sauce-code-pro-nerd-font"    # Source Code Pro (Adobe's font)
 cask "font-ubuntu-mono-nerd-font"       # Ubuntu Mono (clean, modern)
 cask "font-inconsolata-nerd-font"       # Inconsolata (classic programming font)
-cask "font-monaspace-nerd-font"         # Monaspace (GitHub's new font family)
+cask "font-monaspice-nerd-font"         # Monaspace (GitHub's new font family)
 
 # =============================================================================
 # Development Applications
